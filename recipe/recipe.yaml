@@ -16,7 +16,7 @@ source:
     - patches/0001-build-with-maturin-1.x.patch
 
 build:
-  number: 0
+  number: 1
   skip: is_abi3 and not is_python_min
   python:
     version_independent: ${{ is_abi3 }}
